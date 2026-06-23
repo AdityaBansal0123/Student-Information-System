@@ -1,0 +1,10 @@
+docs: initialize comprehensive README with setup and configuration instructions
+docs: remove deprecated README file
+docs: update project documentation and database schema details
+docs: refine system requirements and API endpoint specifications
+docs: integrate application showcase and API response visual assets
+docs: integrate application showcase and API response visual assets
+feat: implement MVC architecture with controller, service, repository, and model layers
+docs: standardize documentation format and architectural overview
+docs: standardize documentation format and architectural overview
+init: bootstrap Spring Boot CRUD application with JPA and MySQL integration
